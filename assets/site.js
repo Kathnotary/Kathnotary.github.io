@@ -3,7 +3,7 @@
   /* ---------- Google Analytics 4 ----------
      Paste your measurement ID (it starts with "G-") between the quotes to switch analytics on.
      Leave it empty and no analytics code is loaded. */
-  var GA_ID = '';
+  var GA_ID = 'G-DBWKC05ET2';
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
