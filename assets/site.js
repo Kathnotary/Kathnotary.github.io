@@ -23,7 +23,7 @@
     var a = e.target.closest ? e.target.closest('a') : null;
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    if (h.indexOf('tel:') === 0) knTrack('phone_click', { link_url: h });
+    if (h.indexOf('tel:') === 0 || h.indexOf('sms:') === 0) knTrack('phone_click', { link_url: h });
     else if (h.indexOf('wa.me') > -1) knTrack('whatsapp_click', { link_url: h });
     else if (h.indexOf('mailto:') === 0) knTrack('email_click', { link_url: h });
     else if (h.indexOf('calendar.app.google') > -1) knTrack('booking_link_click', { link_url: h });
@@ -43,6 +43,7 @@
   if (now < END) {
     var promos = document.querySelectorAll('.promo');
     for (var i = 0; i < promos.length; i++) promos[i].classList.add('show');
+    document.documentElement.classList.add('promo-on');
   }
 
   /* ---------- Menu ---------- */
